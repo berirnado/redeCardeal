@@ -1,0 +1,16 @@
+$TTL 86400
+@   IN  SOA ns1.cardeal.local. admin.cardeal.local. (
+        2026113001
+        3600
+        900
+        604800
+        86400 )
+@          IN  NS  ns1.cardeal.local.
+@          IN  MX  10 mail.cardeal.local.
+ns1        IN  A   192.168.10.10
+gateway    IN  A   192.168.10.1
+srv-infra  IN  A   192.168.10.10
+srv-mail   IN  A   192.168.10.20
+www        IN  A   192.168.10.10
+arquivos   IN  A   192.168.10.10
+mail       IN  A   192.168.10.20
